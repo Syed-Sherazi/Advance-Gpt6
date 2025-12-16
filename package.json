@@ -1,0 +1,43 @@
+{
+  "name": "ai-chatbot-sherazi",
+  "version": "1.0.0",
+  "description": "Production-ready AI Chatbot with Node.js and OpenAI GPT-5 Nano",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "ai",
+    "chatbot",
+    "openai",
+    "express",
+    "nodejs"
+  ],
+  "author": "Sherazi",
+  "license": "MIT",
+  "dependencies": {
+    "express": "5.2.1",
+    "cors": "2.8.5",
+    "dotenv": "17.2.3",
+    "ai": "5.0.113",
+    "@ai-sdk/openai": "2.0.86",
+    "next": "16.0.10",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "lucide-react": "0.561.0",
+    "tailwind-merge": "3.4.0",
+    "tailwindcss-animate": "1.0.7"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "@types/react-dom": "19.2.3",
+    "@types/node": "25.0.1",
+    "typescript": "5.9.3",
+    "tailwindcss": "4.1.18",
+    "postcss": "8.5.6"
+  }
+}
